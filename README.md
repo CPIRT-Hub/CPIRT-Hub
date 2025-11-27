@@ -2,8 +2,6 @@
 
 Welcome to the **CPIRT Hub** – the central place where we publish public tools, kits and knowledge from the **Check Point Incident Response Team (CPIRT)**.
 
-This space is used during active incidents, readiness projects and training to share artefacts with customers, partners and the wider security community.
-
 > If you are here because you are currently working with CPIRT, please follow the instructions provided by your incident handler or engagement manager. When in doubt, ask them before running any tools.
 
 ---
